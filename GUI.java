@@ -10,23 +10,23 @@
 public class GUI extends JFrame implements ActionListener, MouseListener, MouseMotionListener {
     
     public GUI(){
-        setTitle("osu! but better");
-        setSize(900, 700);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-         try {
-            System.out.println(getClass().toString());
-            Image blackImg = ImageIO.read(getClass().getResource("background1.jpg"));
-            setContentPane(new ImagePanel(blackImg));
+    //     setTitle("osu! but better");
+    //     setSize(900, 700);
+    //     setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    //      try {
+    //         System.out.println(getClass().toString());
+    //         Image blackImg = ImageIO.read(getResource("background1.jpg"));
+    //         setContentPane(new ImagePanel(blackImg));
             
 
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
+    //     } catch (IOException e) {
+    //         e.printStackTrace();
+    //     }
 
         
         
-    }
-    public void first(JButton b){
-        this.add(b);
-    }
+    // }
+    // public void firstButton(JButton b){
+    //     this.add(b);
+    // }
 }
