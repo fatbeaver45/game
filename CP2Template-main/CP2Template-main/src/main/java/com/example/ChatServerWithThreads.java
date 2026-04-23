@@ -1,3 +1,4 @@
+package com.example;
 import java.net.*;
 import java.io.*;
 import java.util.ArrayList;
@@ -18,6 +19,8 @@ public class ChatServerWithThreads {
     public static final int LISTENING_PORT = 9876;
 
     public static void main(String[] args) {
+
+        Game game = new Game();
 
         ServerSocket listener;  // Listens for incoming connections.
         Socket connection;      // For communication with the connecting program.
