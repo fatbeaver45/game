@@ -30,6 +30,7 @@ public class SocketClientExample {
             //write to socket using ObjectOutputStream
         ObjectOutputStream   oos = new ObjectOutputStream(socket.getOutputStream());
         ObjectInputStream ois = new ObjectInputStream(socket.getInputStream());
+        int curr = 0;
 
 
         // display via swing
@@ -68,6 +69,23 @@ public class SocketClientExample {
 
 
 
+                        if (curr>textOneRos.length()-1){
+
+if (!gameWon){
+gameWon = true;
+               ImageIcon icon = new ImageIcon("winns.png");
+JLabel label = new JLabel(icon);
+myJPanel.add(label);
+}
+else{
+               ImageIcon icon = new ImageIcon("losees.png");
+JLabel label = new JLabel(icon);
+myJPanel.add(label);
+}
+            }
+            else if (message.equals(textOneRos.get(curr))){
+                curr++;
+            }
 
 
             clientText.addActionListener(e -> {

@@ -18,6 +18,7 @@ public class SocketServerExample {
     private static ServerSocket server;
     //socket server port on which it will listen
     private static int port = 9876;
+    public boolean gameWon = false;
     
     public static void main(String args[]) throws IOException, ClassNotFoundException{
         //create the socket server object
@@ -43,7 +44,10 @@ public class SocketServerExample {
             System.out.println("Message Received: " + message);
             //create ObjectOutputStream object
             ObjectOutputStream oos = new ObjectOutputStream(socket.getOutputStream());
-            //write object to Socket
+            //write object to 
+            
+
+
             oos.writeObject("Hi Client "+message);
             //close resources
             ois.close();
